@@ -1,5 +1,5 @@
 /* حِصن — service worker: opens offline from the cache, refreshes in the background. */
-const V = 'mxrhd3gv';
+const V = 'mxrc19sum';
 const CACHE = 'hisn-' + V;
 const SHELL = ['./', './index.html', './manifest.webmanifest',
   './icon-192.png', './icon-512.png', './icon-maskable-512.png', './apple-touch-icon.png'];
