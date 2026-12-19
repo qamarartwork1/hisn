@@ -753,7 +753,7 @@ nav button .ic{font-size:16px}
       h += '<div class="entry" data-course="' + esc(x.id) + '"><div>' +
         '<div class="t">' + esc(x.ar) + '</div>' +
         '<div class="m">' + esc(x.en) + ' · ' + x.modules.length + ' موديول · ' +
-        x.terms.length + ' مصطلح · ' + x.qa.length + ' سؤال</div></div><div class="go">›</div></div>';
+        x.terms.length + ' مصطلح · ' + x.qa.length + ' أسئلة</div></div><div class="go">›</div></div>';
     });
     box.innerHTML = h;
     box.querySelectorAll('[data-course]').forEach(function (n) {
@@ -766,7 +766,7 @@ nav button .ic{font-size:16px}
     h += '<div class="card"><div style="font-size:18px;font-weight:700">' + esc(c.ar) + '</div>' +
       '<div class="row" style="gap:6px;margin:6px 0 10px"><span class="badge">' + esc(c.en) + '</span>' +
       '<span class="badge ghost">' + c.modules.length + ' موديول</span>' +
-      '<span class="badge ghost">' + c.qa.length + ' سؤال</span></div>' +
+      '<span class="badge ghost">' + c.qa.length + ' أسئلة</span></div>' +
       '<div class="small">' + esc(c.src || '') + (c.date ? ' · ' + esc(c.date) : '') + '</div></div>';
     h += '<h2>الموديولات</h2>';
     c.modules.forEach(function (m, i) {
